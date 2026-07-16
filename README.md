@@ -1,88 +1,61 @@
-# 📚 Student Performance Predictor
+# Student Performance Predictor
 
-Predict a student's exam score based on the number of hours studied using **Linear Regression**.
+A simple ML project that predicts a student's exam score based on how many hours they studied. Uses Linear Regression.
 
 ![Regression Plot](task5_regression_plot.png)
 
-## 🎯 About
+## How it works
 
-This project demonstrates a complete **Machine Learning pipeline** — from data loading to model evaluation — using a simple dataset of study hours vs. exam scores. It's a beginner-friendly project that walks through each step of building a predictive model.
+The idea is straightforward - there's a clear relationship between study hours and scores. I used a basic Linear Regression model to capture that pattern.
 
-**Model Equation:** `Score = 6.78 × Hours + 27.06`  
-**R² Score:** `0.9793` (97.9% accuracy)
+**Model equation:** `Score = 6.78 * Hours + 27.06`  
+**R2 Score:** 0.9793
 
-## 🛠️ Tech Stack
+## Tools used
 
-- **Python 3**
-- **pandas** — Data manipulation and exploration
-- **scikit-learn** — Linear Regression model, train/test split, evaluation metrics
-- **matplotlib** — Data visualization
+- Python 3
+- pandas
+- scikit-learn
+- matplotlib
 
-## 📁 Project Structure
+## Files
 
-```
-student-performance-predictor/
-│
-├── task1_load_and_explore.py   # Load dataset & explore statistics
-├── task2_visualize.py          # Scatter plot visualization
-├── task3_build_model.py        # Train Linear Regression model
-├── task4_predictions.py        # Make predictions on new data
-├── task5_evaluate.py           # Evaluate model (R², MSE, MAE)
-│
-├── task2_scatter_plot.png      # Hours vs Score scatter plot
-├── task5_regression_plot.png   # Final regression line plot
-└── README.md
-```
+| File | Description |
+|------|-------------|
+| `task1_load_and_explore.py` | Loads the dataset and prints basic stats |
+| `task2_visualize.py` | Creates a scatter plot of the data |
+| `task3_build_model.py` | Trains the Linear Regression model |
+| `task4_predictions.py` | Makes predictions on test data and new inputs |
+| `task5_evaluate.py` | Evaluates model performance and plots regression line |
 
-## 🚀 Getting Started
-
-### Prerequisites
+## Setup
 
 ```bash
 pip install pandas scikit-learn matplotlib
 ```
 
-### Run the project
+## Running
+
+Just run the files in order:
 
 ```bash
-# Step 1: Load and explore the data
 python task1_load_and_explore.py
-
-# Step 2: Visualize the data
 python task2_visualize.py
-
-# Step 3: Build the model
 python task3_build_model.py
-
-# Step 4: Make predictions
 python task4_predictions.py
-
-# Step 5: Evaluate the model
 python task5_evaluate.py
 ```
 
-## 📊 Results
+## Results
 
-| Metric               | Value    |
-|----------------------|----------|
-| R² Score             | 0.9793   |
-| Mean Squared Error   | 9.5587   |
-| Mean Absolute Error  | 2.2457   |
+| Metric | Value |
+|--------|-------|
+| R2 Score | 0.9793 |
+| Mean Squared Error | 9.5587 |
+| Mean Absolute Error | 2.2457 |
 
-### Sample Predictions
+The model does a pretty good job - it explains about 98% of the variance in scores, and predictions are off by only ~2 points on average.
 
-| Hours Studied | Predicted Score |
-|---------------|-----------------|
-| 3.5           | 50.81           |
-| 6.5           | 71.16           |
-| 11.0          | 101.69          |
+## License
 
-## 📝 Key Takeaways
-
-- There is a **strong positive linear relationship** between hours studied and exam scores.
-- The model explains **97.9%** of the variance in scores.
-- On average, predictions are off by only **~2.25 points**.
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+MIT
