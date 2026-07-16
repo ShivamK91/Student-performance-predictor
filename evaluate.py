@@ -59,7 +59,7 @@ plt.ylabel('Exam Score', fontsize=13)
 plt.legend(fontsize=11)
 plt.grid(True, linestyle='--', alpha=0.5)
 plt.tight_layout()
-plt.savefig('task5_regression_plot.png', dpi=150)
+plt.savefig('regression_plot.png', dpi=150)
 plt.show()
 
 print("\nRegression plot saved.")

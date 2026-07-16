@@ -18,7 +18,7 @@ plt.xlabel('Hours Studied', fontsize=13)
 plt.ylabel('Exam Score', fontsize=13)
 plt.grid(True, linestyle='--', alpha=0.5)
 plt.tight_layout()
-plt.savefig('task2_scatter_plot.png', dpi=150)
+plt.savefig('scatter_plot.png', dpi=150)
 plt.show()
 
 print("Scatter plot saved.")

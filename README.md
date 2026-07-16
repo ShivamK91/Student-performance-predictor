@@ -2,7 +2,7 @@
 
 A simple ML project that predicts a student's exam score based on how many hours they studied. Uses Linear Regression.
 
-![Regression Plot](task5_regression_plot.png)
+![Regression Plot](regression_plot.png)
 
 ## How it works
 
@@ -22,11 +22,11 @@ The idea is straightforward - there's a clear relationship between study hours a
 
 | File | Description |
 |------|-------------|
-| `task1_load_and_explore.py` | Loads the dataset and prints basic stats |
-| `task2_visualize.py` | Creates a scatter plot of the data |
-| `task3_build_model.py` | Trains the Linear Regression model |
-| `task4_predictions.py` | Makes predictions on test data and new inputs |
-| `task5_evaluate.py` | Evaluates model performance and plots regression line |
+| `load_and_explore.py` | Loads the dataset and prints basic stats |
+| `visualize.py` | Creates a scatter plot of the data |
+| `build_model.py` | Trains the Linear Regression model |
+| `predictions.py` | Makes predictions on test data and new inputs |
+| `evaluate.py` | Evaluates model performance and plots regression line |
 
 ## Setup
 
@@ -39,11 +39,11 @@ pip install pandas scikit-learn matplotlib
 Just run the files in order:
 
 ```bash
-python task1_load_and_explore.py
-python task2_visualize.py
-python task3_build_model.py
-python task4_predictions.py
-python task5_evaluate.py
+python load_and_explore.py
+python visualize.py
+python build_model.py
+python predictions.py
+python evaluate.py
 ```
 
 ## Results
